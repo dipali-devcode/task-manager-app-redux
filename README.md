@@ -130,8 +130,13 @@ GitHub: https://github.com/dipali-devcode
 
 Give it a ⭐ on GitHub and feel free to fork or contribute!
 
-<img width="987" height="256" alt="image" src="https://github.com/user-attachments/assets/a8826b9d-8e8b-421c-9422-0d7caf989662" />
+## 📸 Screenshots
 
-<img width="1075" height="681" alt="image" src="https://github.com/user-attachments/assets/8b28e54a-e667-4ebf-86a3-1758381988be" />
+### Main Screen
+![Main Screen](<img width="1026" height="420" alt="image" src="https://github.com/user-attachments/assets/07bb1e0b-bc73-42db-82ba-bf7321d58dc4" />)
 
-<img width="1020" height="773" alt="image" src="https://github.com/user-attachments/assets/f060bcba-8086-4e3d-9ea3-7a025ee75963" />
+### Edit Task
+![Edit Task]([URL_2](https://github.com/user-attachments/assets/f060bcba-8086-4e3d-9ea3-7a025ee75963))
+
+### Completed Tasks
+![Completed Tasks]([URL_3](https://github.com/user-attachments/assets/8b28e54a-e667-4ebf-86a3-1758381988be))
