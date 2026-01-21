@@ -133,7 +133,7 @@ Give it a ⭐ on GitHub and feel free to fork or contribute!
 ## 📸 Screenshots
 
 ### Main Screen
-![Main Screen](<img width="1026" height="420" alt="image" src="https://github.com/user-attachments/assets/07bb1e0b-bc73-42db-82ba-bf7321d58dc4" />)
+![Main Screen]([URL_1](https://github.com/user-attachments/assets/07bb1e0b-bc73-42db-82ba-bf7321d58dc4))
 
 ### Edit Task
 ![Edit Task]([URL_2](https://github.com/user-attachments/assets/f060bcba-8086-4e3d-9ea3-7a025ee75963))
